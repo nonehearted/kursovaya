@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запись на просмотр - Semerov Realty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <nav>
+            <a href="index.html" class="logo" style="text-decoration: none; color: inherit;">SEMEROV REALTY</a>
+            <ul class="nav-links">
+                <li><a href="index.html">ГЛАВНАЯ</a></li>
+                <li><a href="index.html#about">О НАС</a></li>
+                <li><a href="index.html#projects">ПРОЕКТЫ</a></li>
+                <li><a href="index.html#contacts">КОНТАКТЫ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="breadcrumb">
+        <a href="index.html">Главная</a> <span>/</span>
+        <span>Запись на просмотр</span>
+    </div>
+
+    <section class="booking-hero">
+        <div class="booking-hero-content">
+            <h1>ЗАПИСЬ НА ПРОСМОТР</h1>
+            <p>Забронируйте приватный тур по нашим эксклюзивным проектам</p>
+        </div>
+    </section>
+
+    <div class="booking-container">
+        <div class="booking-grid">
+            <div class="booking-info">
+                <h2 class="section-title">Персональный просмотр</h2>
+                <p style="font-size: 18px; line-height: 1.8; color: #666; margin-bottom: 30px;">
+                    Мы предлагаем эксклюзивные приватные туры по нашим проектам. Наши специалисты проведут вас через каждый этаж, 
+                    расскажут о деталях дизайна, материалах и технологиях, которые делают наши объекты уникальными.
+                </p>
+                
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>Индивидуальный подход</h3>
+                        <p>Каждый тур адаптируется под ваши предпочтения и интересы. Мы покажем именно то, что важно для вас.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Экспертная консультация</h3>
+                        <p>Наши специалисты ответят на все ваши вопросы о проекте, материалах, сроках и условиях покупки.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Гибкое расписание</h3>
+                        <p>Мы подберем удобное для вас время, включая выходные и вечерние часы.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Полная конфиденциальность</h3>
+                        <p>Все встречи проводятся в условиях полной приватности для вашего комфорта.</p>
+                    </div>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Связаться с нами</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>Телефон</h4>
+                            <p><a href="tel:+97141234567">+971 4 123 4567</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p><a href="mailto:bookings@semerovrealty.com">bookings@semerovrealty.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Адрес</h4>
+                            <p>Дубай, ОАЭ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="booking-form-container">
+                <h2 class="section-title">Заполните форму</h2>
+                <form id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Имя *</label>
+                            <input type="text" class="form-control" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Фамилия *</label>
+                            <input type="text" class="form-control" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Email *</label>
+                        <input type="email" class="form-control" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Телефон *</label>
+                            <input type="tel" class="form-control" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Предпочтительная дата</label>
+                            <input type="date" class="form-control" id="preferredDate" name="preferredDate">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Интересующий проект *</label>
+                        <select class="form-control" id="project" name="project" required>
+                            <option value="">Выберите проект</option>
+                            <option value="hartland">Semerov Hartland</option>
+                            <option value="creek-vistas">Semerov Creek Vistas</option>
+                            <option value="reserve">Semerov Reserve</option>
+                            <option value="all">Все проекты</option>
+                            <option value="consultation">Только консультация</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Количество человек</label>
+                        <select class="form-control" id="guests" name="guests">
+                            <option value="1">1 человек</option>
+                            <option value="2" selected>2 человека</option>
+                            <option value="3">3 человека</option>
+                            <option value="4">4 человека</option>
+                            <option value="5+">5+ человек</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Предпочтительное время</label>
+                        <select class="form-control" id="time" name="time">
+                            <option value="morning">Утро (9:00 - 12:00)</option>
+                            <option value="afternoon" selected>День (12:00 - 17:00)</option>
+                            <option value="evening">Вечер (17:00 - 20:00)</option>
+                            <option value="flexible">Гибкое время</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Дополнительные пожелания</label>
+                        <textarea class="form-control" id="message" name="message" rows="4" placeholder="Особые требования, вопросы, предпочтения..."></textarea>
+                    </div>
+
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="privacy" name="privacy" required>
+                        <label for="privacy">
+                            Я согласен с <a href="#" style="color: #c9a961;">Политикой конфиденциальности</a> и даю согласие на обработку моих персональных данных
+                        </label>
+                    </div>
+
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        <label for="newsletter">
+                            Хочу получать информацию о новых проектах и специальных предложениях
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">ЗАБРОНИРОВАТЬ ПРОСМОТР</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно подтверждения -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">✓</div>
+            <h2>ЗАЯВКА ОТПРАВЛЕНА</h2>
+            <p>Благодарим вас за интерес к нашим проектам. Наш специалист свяжется с вами в течение 24 часов для подтверждения времени просмотра и ответит на все ваши вопросы.</p>
+            <button class="modal-btn" onclick="closeModal()">ВЕРНУТЬСЯ НА САЙТ</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>SEMEROV REALTY</h4>
+                <p style="color: rgba(255,255,255,0.7); font-size: 14px; line-height: 1.6;">
+                    Создаем элитные дома с тщательным вниманием к деталям и бескомпромиссным качеством.
+                </p>
+            </div>
+            <div class="footer-section">
+                <h4>БЫСТРЫЕ ССЫЛКИ</h4>
+                <ul>
+                    <li><a href="index.html#about">О Нас</a></li>
+                    <li><a href="index.html#projects">Проекты</a></li>
+                    <li><a href="index.html#contact">Контакты</a></li>
+                    <li><a href="booking.html">Запись на просмотр</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>ПРОЕКТЫ</h4>
+                <ul>
+                    <li><a href="hartland.html">Semerov Hartland</a></li>
+                    <li><a href="creek-vistas.html">Creek Vistas</a></li>
+                    <li><a href="reserve.html">Semerov Reserve</a></li>
+                    <li><a href="index.html#projects">Все Проекты</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>КОНТАКТЫ</h4>
+                <ul>
+                    <li><a href="#">Дубай, ОАЭ</a></li>
+                    <li><a href="mailto:info@semerovrealty.com">info@semerovrealty.com</a></li>
+                    <li><a href="tel:+97141234567">+971 4 123 4567</a></li>
+                    <li><a href="booking.html">Записаться на просмотр</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Semerov Realty. Все права защищены. | <a href="#" style="color: rgba(255,255,255,0.5);">Политика конфиденциальности</a> | <a href="#" style="color: rgba(255,255,255,0.5);">Условия использования</a></p>
+        </div>
+    </footer>
+    <script>
+            // Обработка формы
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Здесь можно добавить отправку данных на сервер
+            // Например, через Fetch API
+            
+            // Показываем модальное окно успеха
+            document.getElementById('successModal').classList.add('active');
+            
+            // Очищаем форму (опционально)
+            setTimeout(() => {
+                this.reset();
+            }, 1000);
+        });
+
+        function closeModal() {
+            document.getElementById('successModal').classList.remove('active');
+        }
+
+        // Закрытие модального окна по клику вне его
+        document.getElementById('successModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        // Устанавливаем минимальную дату - сегодня
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('preferredDate').min = today;
+
+        // Устанавливаем рекомендуемую дату - через 3 дня
+        const recommendedDate = new Date();
+        recommendedDate.setDate(recommendedDate.getDate() + 3);
+        document.getElementById('preferredDate').value = recommendedDate.toISOString().split('T')[0];
+
+        // Header scroll effect (дублируем из основного script.js для этой страницы)
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.2,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
